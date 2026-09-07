@@ -98,7 +98,7 @@ export const resumeData: ResumeData = {
       location: "Chennai, India"
     },
     contact: {
-      email: "mantavya.sharma2025@vitstudent.ac.in",
+      email: "mantavya.1910@gmail.com",
       github: "https://github.com/mantavya1910-byte",
       githubUsername: "github.com/mantavya1910-byte",
       linkedin: "https://www.linkedin.com/in/mantavya-sharma-25591a373/",
