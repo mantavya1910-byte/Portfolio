@@ -4,7 +4,7 @@ export interface TimelineItem {
   organization: string;
   period: string;
   location?: string;
-  type: 'experience' | 'education' | 'club';
+  type: 'experience' | 'education' | 'club' | 'hackathon';
   description: string;
   achievements: string[];
   skills: string[];
@@ -109,6 +109,21 @@ export const resumeData: ResumeData = {
   },
   timeline: [
     {
+      id: "exp-hack-1",
+      role: "Hackathon Builder & Participant",
+      organization: "Resonance 1.0 (48-Hour Hackathon) — SCOPE, VIT Chennai",
+      period: "Sept 7 – 9, 2026",
+      location: "VIT Chennai",
+      type: "hackathon",
+      description: "Competed in an intensive 48-hour hackathon addressing Problem Statement 5, architecting and building Lithium — an autonomous SRE self-healing platform.",
+      achievements: [
+        "Architected full-stack autonomous SRE intelligence platform with Python, FastAPI, SQLite (WAL), and Gemini AI.",
+        "Built dynamic HTML5 Canvas topology graph, chaos injector, time-horizon scrubber, and live SSE streaming.",
+        "Presented functional digital twin simulation and automated post-mortem reporting engine to jury."
+      ],
+      skills: ["FastAPI", "Python", "SQLite WAL", "SRE Architecture", "Google Gemini AI", "Chaos Engineering"]
+    },
+    {
       id: "exp-1",
       role: "Active Member",
       organization: "AVR Club — VIT Chennai",
@@ -148,13 +163,30 @@ export const resumeData: ResumeData = {
       description: "Core academic foundation in Data Structures, Algorithms, Cloud Computing, Operating Systems, Computer Networks, and Object-Oriented Software Design.",
       achievements: [
         "Active participant in collegiate hackathons, technical symposia, and coding challenges.",
-        "Exploring AWS Cloud architectures and modern full-stack web engineering.",
+        "Exploring AWS Cloud architectures, autonomous operations, and modern full-stack web engineering.",
         "Collaborating with student clubs and developer peer groups on software builds."
       ],
       skills: ["Data Structures", "Algorithms", "Cloud Computing", "C/C++", "Java", "Python", "SQL*Plus"]
     }
   ],
   projects: [
+    {
+      id: "proj-lithium",
+      title: "Lithium — Autonomous SRE & Self-Healing Platform",
+      category: "SRE / Distributed Systems & AI",
+      description: "An autonomous operations intelligence platform built during Resonance 1.0 (48-hr Hackathon) that detects microservice outages, diagnoses root causes with AI, and executes zero-touch self-healing.",
+      longDescription: "Lithium is an enterprise-grade autonomous operations platform engineered during the 48-hour Resonance 1.0 Hackathon (Sept 7–9, 2026) at VIT Chennai. It combines a real-time reactive SRE dashboard with a Python/FastAPI orchestration backend, SQLite 3 WAL persistence, Scikit-learn anomaly scoring, and Google Gemini 2.5 post-mortem intelligence.",
+      techStack: ["FastAPI", "Python 3.13", "SQLite 3 (WAL)", "Google Gemini AI", "Scikit-learn", "HTML5 Canvas", "Tailwind CSS"],
+      metrics: "Resonance 1.0 (48-Hr Build)",
+      architectureSummary: "FastAPI Telemetry Stream -> HTML5 Canvas Topology -> Scikit-learn IsolationForest -> Gemini 2.5 PIR Generator -> SQLite 3 WAL Ledger",
+      highlights: [
+        "Engineered real-time microservice dependency topology on HTML5 Canvas with live SSE telemetry streams.",
+        "Developed chaos injection suite simulating DB deadlocks, Auth pod OOM leaks, and volumetric DDoS surges.",
+        "Implemented dual autonomy modes (Hybrid AI-assisted & Full Zero-Touch self-healing) with a safety kill-switch.",
+        "Integrated digital twin time-horizon scrubber predicting saturation cliffs up to 12 minutes in advance."
+      ],
+      featured: true
+    },
     {
       id: "proj-parallax",
       title: "Parallax — Unity Interactive Experience",
@@ -291,21 +323,25 @@ export const resumeData: ResumeData = {
       ]
     },
     {
-      category: "Game Engines, Tools & Cloud",
+      category: "Backend, SRE & Cloud",
       skills: [
-        { name: "Unity Engine", highlight: true },
-        { name: "VS Code", highlight: true },
-        { name: "Git & GitHub", highlight: true },
-        { name: "Itch.io", highlight: false },
+        { name: "FastAPI", highlight: true },
+        { name: "Python", highlight: true },
         { name: "AWS S3 & CloudFront", highlight: true },
+        { name: "Google Gemini AI", highlight: true },
+        { name: "Scikit-learn", highlight: false },
+        { name: "Git & GitHub", highlight: true },
+        { name: "VS Code", highlight: true },
         { name: "Command Line / Terminal", highlight: false }
       ]
     },
     {
-      category: "Databases & Core Concepts",
+      category: "Databases & Storage",
       skills: [
+        { name: "SQLite 3 (WAL Mode)", highlight: true },
         { name: "SQL*Plus", highlight: true },
-        { name: "Relational Database Design", highlight: false },
+        { name: "Oracle SQL", highlight: true },
+        { name: "Relational Database Design (3NF)", highlight: false },
         { name: "Object-Oriented Programming (OOP)", highlight: true },
         { name: "Data Structures & Algorithms", highlight: true }
       ]

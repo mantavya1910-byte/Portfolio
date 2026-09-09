@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { resumeData, TimelineItem } from '../data/resumeData';
-import { Briefcase, GraduationCap, Users, Calendar, MapPin, CheckCircle2 } from 'lucide-react';
+import { Briefcase, GraduationCap, Users, Calendar, MapPin, CheckCircle2, Trophy } from 'lucide-react';
 
 export const Timeline: React.FC = () => {
-  const [activeFilter, setActiveFilter] = useState<'all' | 'experience' | 'club' | 'education'>('all');
+  const [activeFilter, setActiveFilter] = useState<'all' | 'experience' | 'club' | 'education' | 'hackathon'>('all');
 
   const filteredItems = resumeData.timeline.filter((item) => {
     if (activeFilter === 'all') return true;
@@ -13,6 +13,8 @@ export const Timeline: React.FC = () => {
 
   const getIcon = (type: TimelineItem['type']) => {
     switch (type) {
+      case 'hackathon':
+        return <Trophy className="w-4 h-4 text-purple-400" />;
       case 'experience':
         return <Briefcase className="w-4 h-4 text-blue-400" />;
       case 'club':
@@ -40,7 +42,7 @@ export const Timeline: React.FC = () => {
         <div className="flex flex-wrap gap-1.5 p-1 rounded-lg bg-[#121216] border border-white/[0.08] self-start sm:self-auto">
           {[
             { key: 'all', label: 'All' },
-            { key: 'experience', label: 'Work' },
+            { key: 'hackathon', label: 'Hackathons' },
             { key: 'club', label: 'Leadership' },
             { key: 'education', label: 'Education' },
           ].map((tab) => (
