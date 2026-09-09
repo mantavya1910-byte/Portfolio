@@ -139,21 +139,6 @@ export const resumeData: ResumeData = {
       skills: ["AR/VR Concepts", "Interactive Tech", "Team Collaboration", "Problem Solving"]
     },
     {
-      id: "exp-2",
-      role: "Active Member",
-      organization: "GLA Club — VIT Chennai",
-      period: "2025 - Present",
-      location: "VIT Chennai",
-      type: "club",
-      description: "Active member contributing to student networking, technical symposiums, and organizational events.",
-      achievements: [
-        "Assisting in coordinating club activities, technical discussions, and student meetups.",
-        "Building strong peer connections across different engineering batches and domains.",
-        "Actively expanding skills in modern software engineering and community leadership."
-      ],
-      skills: ["Event Coordination", "Peer Networking", "Technical Exploration", "Leadership"]
-    },
-    {
       id: "edu-1",
       role: "B.Tech in Computer Science & Engineering",
       organization: "Vellore Institute of Technology (VIT), Chennai",
@@ -282,8 +267,8 @@ export const resumeData: ResumeData = {
     {
       title: "Gaming & Interactive Media",
       subtitle: "Creative Technology",
-      description: "Passionate about interactive gameplay mechanics, modern computer graphics, and technical community building with GLA Club.",
-      tag: "GLA & INTERACTIVE",
+      description: "Passionate about interactive gameplay mechanics, modern computer graphics, real-time rendering, and creative technology.",
+      tag: "3D & INTERACTIVE",
       iconName: "Rocket"
     },
     {
