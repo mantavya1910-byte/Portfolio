@@ -42,7 +42,7 @@ export const Timeline: React.FC = () => {
         <div className="flex flex-wrap gap-1.5 p-1 rounded-lg bg-[#121216] border border-white/[0.08] self-start sm:self-auto">
           {[
             { key: 'all', label: 'All' },
-            { key: 'hackathon', label: 'Hackathons' },
+            { key: 'hackathon', label: 'Hackathons & Wins' },
             { key: 'club', label: 'Leadership' },
             { key: 'education', label: 'Education' },
           ].map((tab) => (

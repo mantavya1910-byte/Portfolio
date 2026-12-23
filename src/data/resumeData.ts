@@ -109,14 +109,29 @@ export const resumeData: ResumeData = {
   },
   timeline: [
     {
+      id: "exp-pitchshift",
+      role: "Winner — Team Nirvana",
+      organization: "PITCH//SHIFT (Pitch. Adapt. Overcome.) — VIT Chennai",
+      period: "Late 2026",
+      location: "VIT Chennai",
+      type: "hackathon",
+      description: "Secured a spot among the winners at PITCH//SHIFT alongside teammates Abhiudaya Shrivastava and Hetarth Shah, pitching an innovative solution to a real-world problem and adapting under live Q&A challenges.",
+      achievements: [
+        "Attracted 3.25 lakh tokens in peer investment, selling 65 shares — the highest number of shares sold by any participating business.",
+        "Collaborated with Abhiudaya Shrivastava and Hetarth Shah to identify a core problem, iterate under pressure, and deliver a compelling pitch."
+      ],
+      skills: ["Pitching", "Entrepreneurship", "Problem Solving", "Critical Thinking", "Team Collaboration"]
+    },
+    {
       id: "exp-hack-1",
-      role: "Hackathon Builder & Participant",
+      role: "Top 50 Finalist & Hackathon Builder (Team Nirvana)",
       organization: "Resonance 1.0 (48-Hour Hackathon) — SCOPE, VIT Chennai",
       period: "Sept 7 – 9, 2026",
       location: "VIT Chennai",
       type: "hackathon",
-      description: "Competed in an intensive 48-hour hackathon addressing Problem Statement 5, architecting and building Lithium — an autonomous SRE self-healing platform.",
+      description: "Competed in an intensive 48-hour hackathon addressing Problem Statement 5 with Team Nirvana, placing among the Top 50 teams (Certificate of Merit) by architecting and building Lithium — an autonomous SRE self-healing platform.",
       achievements: [
+        "Awarded Certificate of Merit for finishing among the Top 50 teams at Resonance 1.0 (issued Sept 15, 2026).",
         "Architected full-stack autonomous SRE intelligence platform with Python, FastAPI, SQLite (WAL), and Gemini AI.",
         "Built dynamic HTML5 Canvas topology graph, chaos injector, time-horizon scrubber, and live SSE streaming.",
         "Presented functional digital twin simulation and automated post-mortem reporting engine to jury."
@@ -159,10 +174,10 @@ export const resumeData: ResumeData = {
       id: "proj-lithium",
       title: "Lithium — Autonomous SRE & Self-Healing Platform",
       category: "SRE / Distributed Systems & AI",
-      description: "An autonomous operations intelligence platform built during Resonance 1.0 (48-hr Hackathon) that detects microservice outages, diagnoses root causes with AI, and executes zero-touch self-healing.",
-      longDescription: "Lithium is an enterprise-grade autonomous operations platform engineered during the 48-hour Resonance 1.0 Hackathon (Sept 7–9, 2026) at VIT Chennai. It combines a real-time reactive SRE dashboard with a Python/FastAPI orchestration backend, SQLite 3 WAL persistence, Scikit-learn anomaly scoring, and Google Gemini 2.5 post-mortem intelligence.",
+      description: "An autonomous operations intelligence platform built with Team Nirvana during Resonance 1.0 (Top 50 teams, Certificate of Merit) that detects microservice outages, diagnoses root causes with AI, and executes zero-touch self-healing.",
+      longDescription: "Lithium is an enterprise-grade autonomous operations platform engineered with Team Nirvana during the 48-hour Resonance 1.0 Hackathon (Sept 7–9, 2026) at VIT Chennai, earning a Certificate of Merit among the Top 50 teams. It combines a real-time reactive SRE dashboard with a Python/FastAPI orchestration backend, SQLite 3 WAL persistence, Scikit-learn anomaly scoring, and Google Gemini 2.5 post-mortem intelligence.",
       techStack: ["FastAPI", "Python 3.13", "SQLite 3 (WAL)", "Google Gemini AI", "Scikit-learn", "HTML5 Canvas", "Tailwind CSS"],
-      metrics: "Resonance 1.0 (48-Hr Build)",
+      metrics: "Resonance 1.0 • Top 50 Teams",
       architectureSummary: "FastAPI Telemetry Stream -> HTML5 Canvas Topology -> Scikit-learn IsolationForest -> Gemini 2.5 PIR Generator -> SQLite 3 WAL Ledger",
       highlights: [
         "Engineered real-time microservice dependency topology on HTML5 Canvas with live SSE telemetry streams.",
@@ -333,6 +348,19 @@ export const resumeData: ResumeData = {
     }
   ],
   certifications: [
+    {
+      title: "Introduction to AI",
+      issuer: "Google (offered through Coursera)",
+      date: "November 2026",
+      credentialUrl: "https://coursera.org/verify/MMNPTNZMBKV8",
+      badgeText: "GOOGLE / COURSERA"
+    },
+    {
+      title: "Certificate of Merit — Top 50 Teams (Resonance 1.0)",
+      issuer: "VIT Chennai • Team Nirvana",
+      date: "September 2026",
+      badgeText: "TOP 50 MERIT"
+    },
     {
       title: "Data Structure & Algorithms Bootcamp",
       issuer: "GeeksforGeeks (by Mr. Sandeep Jain)",
